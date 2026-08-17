@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Abelha', 'Crisopideo', 'Joaninha']
+
+roboflow:
+  workspace: joss-workspace-8gmpy
+  project: insectdetec-jrsy6
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/joss-workspace-8gmpy/insectdetec-jrsy6/dataset/2
